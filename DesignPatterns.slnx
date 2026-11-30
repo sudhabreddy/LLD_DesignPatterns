@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DesignPatterns.Notifications/DesignPatterns.Notifications.csproj" />
+  <Project Path="DesignPatterns/DesignPatterns.csproj" />
+</Solution>
