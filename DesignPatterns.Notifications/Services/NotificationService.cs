@@ -29,7 +29,7 @@ public class NotificationService
 
     private static NotificationFactoryRegistry CreateDefaultRegistry() =>
         new NotificationFactoryRegistry()
-            .Register("sms", new SmsNotificationFactory())
-            .Register("push", new PushNotificationFactory())
-            .Register("whatsapp", new WhatsAppNotificationFactory());
+            .Register(NotificationChannels.Sms, new SmsNotificationFactory())
+            .Register(NotificationChannels.Push, new PushNotificationFactory())
+            .Register(NotificationChannels.WhatsApp, new WhatsAppNotificationFactory());
 }

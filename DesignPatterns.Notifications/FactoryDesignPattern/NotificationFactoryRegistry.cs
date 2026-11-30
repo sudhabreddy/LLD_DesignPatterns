@@ -1,3 +1,5 @@
+using DesignPatterns.Services;
+
 namespace DesignPatterns.FactoryDesignPattern;
 
 internal class NotificationFactoryRegistry
@@ -24,9 +26,7 @@ internal class NotificationFactoryRegistry
 
         if (!_factories.TryGetValue(channel, out var factory))
         {
-            throw new KeyNotFoundException(
-                $"No notification factory registered for channel '{channel}'. " +
-                $"Registered channels: {string.Join(", ", _factories.Keys)}.");
+            throw new UnsupportedNotificationChannelException(channel, _factories.Keys);
         }
 
         return factory;
